@@ -1,5 +1,4 @@
-“我的第一个 Git 练习文件”
+我的第一个Git 练习文件
 第二行：我在学习Git
 第三行：在feature-test 分支添加
-第四行：feature-test 分支添加第四行“
-echo 张四行：featrre-test 分支专属”
+第四行：feature-test 分支专属
